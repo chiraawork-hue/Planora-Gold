@@ -1,10 +1,10 @@
 {
   "brand": "Emasku",
   "type": "reference_price_per_gram",
-  "price_idr_per_gram": 2277000,
+  "price_idr_per_gram": 2327000,
   "currency": "IDR",
-  "source_updated_at": "2026-12-02T15:49:00+07:00",
-  "fetched_at": "2026-12-02T22:44:36.884813+00:00",
+  "source_updated_at": "2026-12-04T08:20:00+07:00",
+  "fetched_at": "2026-12-04T01:59:57.303696+00:00",
   "source_url": "https://hartadinataabadi.co.id/",
   "disclaimer": "Harga referensi EMASKU per gram dari situs resmi; bukan harga buyback atau harga transaksi per keping."
 }
